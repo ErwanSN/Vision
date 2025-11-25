@@ -86,18 +86,23 @@ export default function FeaturedProducts() {
   }, [])
 
   return (
-    <section className="py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="font-playfair text-4xl font-bold text-primary-900 mb-4">
-            Produits en Vedette
+    <section className="py-24 bg-cream-50">
+      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        {/* Section header */}
+        <div className="text-center mb-16">
+          <span className="text-accent text-navy-800 font-medium mb-4 block">
+            Nouvelle Collection
+          </span>
+          <h2 className="heading-secondary mb-6">
+            Pièces d&apos;Exception
           </h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
-            Découvrez notre sélection de pièces d'exception, choisies avec soin pour leur qualité et leur raffinement
+          <p className="font-sans text-navy-600 max-w-2xl mx-auto leading-relaxed">
+            Une sélection raffinée qui incarne notre engagement envers la qualité exceptionnelle et le style intemporel
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Products grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

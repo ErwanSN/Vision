@@ -5,12 +5,12 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 210 11% 15%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 210 11% 15%;
+    --foreground: 210 20% 98%;
   }
 }
 
@@ -18,29 +18,65 @@
   * {
     @apply border-gray-200;
   }
+
   body {
-    @apply bg-white text-gray-900;
+    @apply bg-cream-50 text-navy-900 antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-light tracking-wide;
+  }
+
+  p, span, a {
+    @apply font-sans;
   }
 }
 
 @layer components {
+  /* Ralph Lauren inspired button styles */
   .btn-primary {
-    @apply bg-primary-900 hover:bg-primary-800 text-white px-6 py-3 rounded-md font-medium transition-colors duration-200;
+    @apply bg-navy-950 hover:bg-navy-900 text-white px-8 py-3.5
+           font-sans text-sm tracking-widest uppercase font-medium
+           transition-all duration-300 border border-navy-950 hover:border-navy-900;
   }
 
   .btn-secondary {
-    @apply bg-white hover:bg-gray-50 text-primary-900 border border-primary-900 px-6 py-3 rounded-md font-medium transition-colors duration-200;
+    @apply bg-transparent hover:bg-navy-950 text-navy-950 hover:text-white
+           border-2 border-navy-950 px-8 py-3.5
+           font-sans text-sm tracking-widest uppercase font-medium
+           transition-all duration-300;
   }
 
   .btn-gold {
-    @apply bg-gold-500 hover:bg-gold-600 text-white px-6 py-3 rounded-md font-medium transition-colors duration-200;
+    @apply bg-gold-500 hover:bg-gold-600 text-white px-8 py-3.5
+           font-sans text-sm tracking-widest uppercase font-medium
+           transition-all duration-300 border border-gold-500 hover:border-gold-600;
   }
 
+  /* Elegant input fields */
   .input-field {
-    @apply w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+    @apply w-full px-4 py-3 border border-gray-300
+           focus:outline-none focus:border-navy-950 focus:ring-1 focus:ring-navy-950
+           bg-white text-navy-900 font-sans text-sm
+           transition-all duration-200;
   }
 
+  /* Minimalist card design */
   .card {
-    @apply bg-white rounded-lg shadow-md p-6;
+    @apply bg-white border border-gray-200 p-8;
+  }
+
+  /* Typography utilities */
+  .heading-primary {
+    @apply font-serif text-4xl md:text-5xl lg:text-6xl font-light tracking-wide text-navy-950;
+  }
+
+  .heading-secondary {
+    @apply font-serif text-3xl md:text-4xl font-light tracking-wide text-navy-950;
+  }
+
+  .text-accent {
+    @apply font-sans text-sm tracking-widest uppercase text-navy-800;
   }
 }

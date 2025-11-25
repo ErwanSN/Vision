@@ -9,36 +9,61 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: '#f5f7fa',
-          100: '#eaeef4',
-          200: '#d0dbe6',
-          300: '#a7bdd0',
-          400: '#7899b5',
-          500: '#587b9d',
-          600: '#456283',
-          700: '#38506b',
-          800: '#31445a',
-          900: '#2d3c4d',
-          950: '#1e2733',
+        // Ralph Lauren inspired color palette
+        navy: {
+          50: '#f0f4f8',
+          100: '#d9e2ec',
+          200: '#bcccdc',
+          300: '#9fb3c8',
+          400: '#829ab1',
+          500: '#627d98',
+          600: '#486581',
+          700: '#334e68',
+          800: '#243b53',
+          900: '#102a43',
+          950: '#001529', // Deep navy - signature RL color
         },
+        cream: {
+          50: '#fefefe',
+          100: '#fcfcfc',
+          200: '#f8f8f6',
+          300: '#f5f4f0',
+          400: '#efeee8',
+          500: '#e8e6dd',
+          600: '#d4cfc0',
+          700: '#b8b0a0',
+          800: '#988f7c',
+          900: '#6d6555',
+        },
+        // Accent gold for subtle luxury touches
         gold: {
           50: '#fdfcf7',
           100: '#faf6e8',
           200: '#f4eac5',
           300: '#ecd898',
           400: '#e3c064',
-          500: '#daa520',
-          600: '#c18b1a',
-          700: '#a06d16',
-          800: '#835818',
-          900: '#6e4918',
-          950: '#40270a',
+          500: '#b8964f', // Muted gold
+          600: '#9a7b42',
+          700: '#7d6436',
+          800: '#5f4d2a',
+          900: '#40331c',
         },
       },
       fontFamily: {
-        serif: ['var(--font-playfair)', 'serif'],
-        sans: ['var(--font-inter)', 'sans-serif'],
+        // Elegant serif fonts inspired by Ralph Lauren
+        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"Montserrat"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      spacing: {
+        '18': '4.5rem',
+        '88': '22rem',
+        '100': '25rem',
+        '112': '28rem',
+        '128': '32rem',
+      },
+      letterSpacing: {
+        'wider': '0.05em',
+        'widest': '0.15em',
       },
     },
   },
